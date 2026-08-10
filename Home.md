@@ -29,6 +29,4 @@ curl -s -X POST "https://tools-hml.scielo.org/api/v1/reference/docx/" \
   -F "type=jats"
 ```
 
-Detalhes e mais exemplos: [Autenticação](autenticacao.md) · [API REST](api-rest.md)
-
 ---
