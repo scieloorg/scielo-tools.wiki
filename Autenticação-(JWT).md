@@ -23,7 +23,7 @@ export BASE_URL="https://tools-hml.scielo.org"
 
 ---
 
-## 1. Obter access + refresh
+## Obter access + refresh
 
 ### curl (JSON)
 
@@ -80,7 +80,7 @@ Exemplo de falha de credenciais (corpo típico SimpleJWT):
 
 ---
 
-## 2. Renovar o access token
+## Renovar o access token
 
 O refresh **não** exige o header `Authorization`. Envie só o refresh no body.
 
@@ -111,7 +111,7 @@ Se o refresh expirou (após ~1 dia), volte ao passo 1 (login com username/passwo
 
 ---
 
-## 3. Chamar um endpoint protegido
+## Chamar um endpoint protegido
 
 Todas as rotas sob `/api/v1/reference/` exigem autenticação (`IsAuthenticated`).
 
@@ -156,7 +156,7 @@ Nesse caso: `refresh` ou novo `token/`.
 
 ---
 
-## 4. Fluxo completo num script shell
+## Fluxo completo num script shell
 
 ```bash
 #!/usr/bin/env bash
@@ -185,7 +185,7 @@ curl -s -X POST "${BASE_URL}/api/v1/reference/" \
 
 ---
 
-## 5. Sessão Wagtail (Browsable API)
+## Sessão Wagtail (Browsable API)
 
 Útil para testes manuais no browser, **sem** montar JWT:
 
