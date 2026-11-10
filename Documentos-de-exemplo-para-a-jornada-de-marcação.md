@@ -1,4 +1,3 @@
-## Documentos de exemplo para a jornada de marcação 
 
 | Arquivo | Para qual jornada |
 |---|---|
