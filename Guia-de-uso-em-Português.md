@@ -132,7 +132,7 @@ Os avisos que permaneceram, entre outros:
 
 O XML também está na caixa de texto de **Validar** e de **Pacote**. Não há um botão só para o XML: ele viaja dentro do zip.
 
-## 2. Artigo com erros apontados na validação
+## Jornada 2 Artigo com erros apontados na validação
 
 Use [ric-9999-0001-with-erro.docx](../amostras/ric-9999-0001-with-erro.docx). O título do manuscrito fica `ric-9999-0001-with-erro`. O volume é o mesmo. Três falhas foram deixadas de propósito:
 
@@ -193,7 +193,7 @@ Para incluir mais uma à mão:
 
 Não há uma lista suspensa de tipos. O tipo entra pelo modelo ou pelo JSON.
 
-## 4. Inclusão manual
+## Jornada 4 Inclusão manual
 
 Esta jornada não usa DOCX. O texto está nos três arquivos `.txt` da pasta de amostras, no mesmo tamanho do artigo completo. As imagens são as cinco `ric-9999-0001-without-erro-gfNN.png`.
 
@@ -205,7 +205,6 @@ Esta jornada não usa DOCX. O texto está nos três arquivos `.txt` da pasta de 
 4. **Salvar**.
 
 <img width="1093" height="817" alt="01-criar" src="https://github.com/user-attachments/assets/02ed9d0f-4fce-420a-beb2-75abca7acc5b" />
-
 
 
 ### 2. Colar o front
