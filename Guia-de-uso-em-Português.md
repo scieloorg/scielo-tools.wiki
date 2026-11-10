@@ -162,7 +162,7 @@ A aba `ERROR` lista essas referências sem citação no corpo. A referência 17,
 
 Para ler tudo, use **Baixar CSV de validação**. As colunas são `group`, `title`, `parent`, `parent_id`, `parent_article_type`, `item`, `sub_item`, `attribute`, `validation_type`, `response`, `expected_value`, `got_value` e `advice`. `response` é `CRITICAL`, `ERROR` ou `WARNING`.
 
-## 3. Tipos de referência
+## Jornada 3 Vários tipos de referência
 
 Use [ric-9999-0001-referencias.docx](../amostras/ric-9999-0001-referencias.docx). O título do manuscrito fica `ric-9999-0001-referencias`. A frente e o corpo são os do artigo completo. Das 30 referências, a maior parte é de periódico. As últimas trazem outros tipos:
 
