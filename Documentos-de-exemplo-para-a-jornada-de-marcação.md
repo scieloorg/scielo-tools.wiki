@@ -1,12 +1,3 @@
-# Guia de uso da marcação
-
-Manual para quem marca um manuscrito no SciELO Tools. O mesmo roteiro está em três línguas.
-
-- [Português](Guia de uso em Português)
-- [English](en/marking-guide.md)
-- [Español](es/guia-marcado.md)
-
-
 ## Documentos de exemplo para a jornada de marcação 
 
 | Arquivo | Para qual jornada |
