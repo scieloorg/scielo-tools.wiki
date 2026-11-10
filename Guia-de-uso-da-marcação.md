@@ -2,7 +2,7 @@
 
 Manual para quem marca um manuscrito no SciELO Tools. O mesmo roteiro está em três línguas.
 
-- [Português](Português)
+- [Português](Guia de uso em Português)
 - [English](en/marking-guide.md)
 - [Español](es/guia-marcado.md)
 
